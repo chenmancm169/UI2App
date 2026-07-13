@@ -3,7 +3,7 @@
 # UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation
 
 [![Project Page](https://img.shields.io/badge/🌐_Project_Page-UI2App-blue)](https://chenmancm169.github.io/UI2App-ProjectPage/)
-[![arXiv](https://img.shields.io/badge/arXiv-coming_soon-b31b1b.svg)](#)
+[![arXiv](https://img.shields.io/badge/arXiv-2607.06306-b31b1b.svg)](https://arxiv.org/abs/2607.06306)
 [![Dataset](https://img.shields.io/badge/🤗_Dataset-UI2App-yellow)](https://huggingface.co/datasets/UI2App/UI2App)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
@@ -49,14 +49,17 @@ that reproduces both the look _and_ the interactive behavior implied by those sc
 
 ## Citation
 
-If you find UI2App useful, please consider citing (BibTeX will be finalized on release):
+If you find UI2App useful, please consider citing:
 
 ```bibtex
 @article{chen2026ui2app,
-  title   = {UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation},
-  author  = {Chen, Grace Man and Guo, Litao and Wu, Yifan and Chen, Yiyu and Tseng, Yenchi and Liu, Sicheng and Luo, Yuyu and Chen, Ying-Cong},
-  journal = {arXiv preprint},
-  year    = {2026}
+  title         = {UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation},
+  author        = {Chen, Grace Man and Guo, Litao and Wu, Yifan and Chen, Yiyu and Tseng, Yenchi and Liu, Sicheng and Luo, Yuyu and Chen, Ying-Cong},
+  journal       = {arXiv preprint arXiv:2607.06306},
+  year          = {2026},
+  eprint        = {2607.06306},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SE}
 }
 ```
 
