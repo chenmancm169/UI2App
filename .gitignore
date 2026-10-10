@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+data/apps/
+data/sources/
+data/runs/
+*.log
+.DS_Store
+
+# Local experiment outputs
+paper_results/
+results/
+outputs/
+data/annotations/
